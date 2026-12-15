@@ -127,12 +127,9 @@ One optional step sends the serial number to the maker's website to fetch the ex
 
 ## Status
 
-Run end to end on one laptop, a Lenovo ThinkPad on Windows 10 with Windows PowerShell 5.1 and Edge: scan, notes, page, summary and the four manual checks, including the camera. That run started from the downloaded folder. The page and its rules are also tested with real clicks in headless Chrome at 1366×768 and 1920×1080.
+Run end to end on one laptop, a Lenovo ThinkPad on Windows 10 with Windows PowerShell 5.1 and Edge: installing from the link with the one-line quick start, scan, notes, page, summary and the four manual checks, including the camera. The page and its rules are also tested with real clicks in headless Chrome at 1366×768 and 1920×1080.
 
-Not yet confirmed:
-
-- Installing from the link with the one-line quick start.
-- The scanner's own request for administrator rights. Permission prompts were switched off on the test laptop, so every session there already had them.
+Not yet confirmed: the scanner's own request for administrator rights. Permission prompts were switched off on the test laptop, so every session there already had them.
 
 ## Licence
 
