@@ -1,0 +1,8 @@
+{
+  "model": "Dell Latitude 5490",
+  "madeYear": 2018,
+  "madeBasis": "Dell released the Latitude 5490 in 2018.",
+  "cpu": {
+    "goodFor": "Handles everyday work, many browser tabs and light photo editing. Heavy video editing and new games will feel slow."
+  }
+}

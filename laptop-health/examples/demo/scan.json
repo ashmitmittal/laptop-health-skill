@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "scannedAt": "2026-12-15 10:12:40",
+    "admin": true,
+    "durationSeconds": 43.8
+  },
+  "system": {
+    "manufacturer": "Dell Inc.",
+    "modelName": "Latitude 5490",
+    "modelNumber": "Latitude 5490",
+    "machineType": null,
+    "serial": "DEMO4821",
+    "biosVersion": "1.21.0",
+    "biosDate": "2022-06-14"
+  },
+  "cpu": {
+    "name": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+    "cores": 4,
+    "threads": 8,
+    "baseMHz": 1700,
+    "temperatureRestC": 44.0,
+    "temperatureSource": "ACPI thermal zone (MSAcpi_ThermalZoneTemperature, hottest zone)",
+    "loadTestSeconds": 20,
+    "temperatureLoadC": 81.0,
+    "percentOfMaxFrequencyLoad": 100,
+    "avgMHzLoad": 1896,
+    "windowsReportedMHz": 1896,
+    "effectiveMHzLoad": 3120,
+    "minEffectiveMHzLoad": 2980,
+    "avgCpuUtilizationLoad": 97.4,
+    "minPercentOfMaxFrequencyLoad": 100,
+    "throttled": false,
+    "throttleEvidence": [],
+    "onAcDuringLoad": false
+  },
+  "memory": {
+    "totalGB": 8,
+    "usableGB": 7.86,
+    "slotsTotal": 2,
+    "slotsUsed": 1,
+    "maxGB": 32,
+    "sticks": [
+      {
+        "slot": "DIMM A",
+        "sizeGB": 8,
+        "speedMHz": 2400,
+        "configuredMHz": 2400,
+        "type": "DDR4",
+        "maker": "SK Hynix",
+        "partNumber": "HMA81GS6CJR8N-VK"
+      }
+    ],
+    "memoryErrorEvents": 0,
+    "memoryErrorDetail": {
+      "memoryDiagnosticFailuresAllHistory": 0,
+      "wheaMemoryEventsLast30Days": 0
+    }
+  },
+  "disks": {
+    "physical": [
+      {
+        "model": "KXG60ZNV256G NVMe 256GB",
+        "type": "SSD",
+        "bus": "NVMe",
+        "sizeGB": 238.5,
+        "health": "Healthy",
+        "wearPercent": 23,
+        "powerOnHours": 9812,
+        "temperatureC": 38,
+        "readErrors": 0,
+        "writeErrors": 0,
+        "hostsC": true
+      }
+    ],
+    "volumes": [
+      {
+        "letter": "C",
+        "label": "OS",
+        "fileSystem": "NTFS",
+        "sizeGB": 237.3,
+        "freeGB": 61.2
+      }
+    ],
+    "sequentialReadMBpsC": 1480.2
+  },
+  "battery": {
+    "designMWh": 68000,
+    "fullChargeMWh": 46240,
+    "cycleCount": 512,
+    "chargePercent": 81,
+    "onAC": false,
+    "maker": "SMP",
+    "name": "DELL GJKNX85",
+    "chemistry": "LiP",
+    "manufactureDate": "2018-05-04",
+    "runtimeAtFullChargeNowMinutes": 312,
+    "runtimeAtDesignCapacityMinutes": 459
+  },
+  "display": {
+    "resolution": "1920x1080",
+    "widthPx": 1920,
+    "heightPx": 1080,
+    "sizeInches": 14.0,
+    "refreshHz": 60,
+    "panelMaker": "AUO",
+    "panelProductCode": "223D",
+    "panelModelName": null,
+    "panelYear": 2018,
+    "panelWeek": 9,
+    "allMonitors": [
+      {
+        "maker": "AUO",
+        "productCode": "223D",
+        "modelName": null,
+        "year": 2018,
+        "week": 9,
+        "sizeInches": 14.0,
+        "internal": true
+      }
+    ]
+  },
+  "gpu": {
+    "name": "Intel(R) UHD Graphics 620",
+    "all": [
+      "Intel(R) UHD Graphics 620"
+    ]
+  },
+  "wireless": {
+    "wifiAdapter": "Intel(R) Dual Band Wireless-AC 8265",
+    "radioTypes": [
+      "802.11b",
+      "802.11g",
+      "802.11n",
+      "802.11a",
+      "802.11ac"
+    ],
+    "bluetoothPresent": true,
+    "bluetoothVersion": "4.2"
+  },
+  "windows": {
+    "edition": "Windows 11 Pro",
+    "version": "24H2",
+    "build": "26100.4652",
+    "installDate": "2025-03-02",
+    "activated": true,
+    "licenceChannel": "OEM:DM",
+    "latestUpdateDate": "2026-12-09",
+    "secureBoot": true,
+    "tpmPresent": true,
+    "tpmVersion": "2.0",
+    "bitlockerC": "Off",
+    "bitlockerCVolumeStatus": "FullyDecrypted",
+    "defenderInstalled": true,
+    "defenderRealTimeProtection": true,
+    "antivirusProducts": [
+      "Windows Defender"
+    ]
+  },
+  "security": {
+    "domainJoined": false,
+    "azureAdJoined": false,
+    "mdmEnrolled": false,
+    "remoteAccessApps": [
+      "AnyDesk [installed]"
+    ],
+    "remoteDesktopEnabled": false,
+    "uacEnabled": true,
+    "biosPasswordSet": null,
+    "computrace": null,
+    "computraceAgentFilePresent": false
+  },
+  "stability": {
+    "logCoverageDays": 212.3,
+    "windowDays": 30,
+    "windowStart": "2026-11-15",
+    "unexpectedShutdowns": 0,
+    "blueScreens": 2,
+    "diskErrors": 0,
+    "wheaErrors": 0,
+    "wheaByEventId": {},
+    "lastUnexpectedShutdown": null,
+    "lastBlueScreen": "2026-12-02"
+  },
+  "notes": [
+    "system.machineType: machine type is only derivable on Lenovo (first 4 characters of the model number); this is not a Lenovo",
+    "security.biosPasswordSet: Lenovo_BiosPasswordSettings unavailable (not a Lenovo, or WMI BIOS interface missing)",
+    "security.computrace: this BIOS lists no Absolute/Computrace setting through Lenovo_BiosSetting, so the BIOS state is not readable"
+  ]
+}

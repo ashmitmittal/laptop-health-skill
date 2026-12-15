@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laptop health report</title>
+<script>
+const scan = /*__SCAN__*/{
+  "meta": {
+    "scannedAt": "2026-12-15 10:12:40",
+    "admin": true,
+    "durationSeconds": 43.8
+  },
+  "system": {
+    "manufacturer": "Dell Inc.",
+    "modelName": "Latitude 5490",
+    "modelNumber": "Latitude 5490",
+    "machineType": null,
+    "serial": "DEMO4821",
+    "biosVersion": "1.21.0",
+    "biosDate": "2022-06-14"
+  },
+  "cpu": {
+    "name": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+    "cores": 4,
+    "threads": 8,
+    "baseMHz": 1700,
+    "temperatureRestC": 44.0,
+    "temperatureSource": "ACPI thermal zone (MSAcpi_ThermalZoneTemperature, hottest zone)",
+    "loadTestSeconds": 20,
+    "temperatureLoadC": 81.0,
+    "percentOfMaxFrequencyLoad": 100,
+    "avgMHzLoad": 1896,
+    "windowsReportedMHz": 1896,
+    "effectiveMHzLoad": 3120,
+    "minEffectiveMHzLoad": 2980,
+    "avgCpuUtilizationLoad": 97.4,
+    "minPercentOfMaxFrequencyLoad": 100,
+    "throttled": false,
+    "throttleEvidence": [],
+    "onAcDuringLoad": false
+  },
+  "memory": {
+    "totalGB": 8,
+    "usableGB": 7.86,
+    "slotsTotal": 2,
+    "slotsUsed": 1,
+    "maxGB": 32,
+    "sticks": [
+      {
+        "slot": "DIMM A",
+        "sizeGB": 8,
+        "speedMHz": 2400,
+        "configuredMHz": 2400,
+        "type": "DDR4",
+        "maker": "SK Hynix",
+        "partNumber": "HMA81GS6CJR8N-VK"
+      }
+    ],
+    "memoryErrorEvents": 0,
+    "memoryErrorDetail": {
+      "memoryDiagnosticFailuresAllHistory": 0,
+      "wheaMemoryEventsLast30Days": 0
+    }
+  },
+  "disks": {
+    "physical": [
+      {
+        "model": "KXG60ZNV256G NVMe 256GB",
+        "type": "SSD",
+        "bus": "NVMe",
+        "sizeGB": 238.5,
+        "health": "Healthy",
+        "wearPercent": 23,
+        "powerOnHours": 9812,
+        "temperatureC": 38,
+        "readErrors": 0,
+        "writeErrors": 0,
+        "hostsC": true
+      }
+    ],
+    "volumes": [
+      {
+        "letter": "C",
+        "label": "OS",
+        "fileSystem": "NTFS",
+        "sizeGB": 237.3,
+        "freeGB": 61.2
+      }
+    ],
+    "sequentialReadMBpsC": 1480.2
+  },
+  "battery": {
+    "designMWh": 68000,
+    "fullChargeMWh": 46240,
+    "cycleCount": 512,
+    "chargePercent": 81,
+    "onAC": false,
+    "maker": "SMP",
+    "name": "DELL GJKNX85",
+    "chemistry": "LiP",
+    "manufactureDate": "2018-05-04",
+    "runtimeAtFullChargeNowMinutes": 312,
+    "runtimeAtDesignCapacityMinutes": 459
+  },
+  "display": {
+    "resolution": "1920x1080",
+    "widthPx": 1920,
+    "heightPx": 1080,
+    "sizeInches": 14.0,
+    "refreshHz": 60,
+    "panelMaker": "AUO",
+    "panelProductCode": "223D",
+    "panelModelName": null,
+    "panelYear": 2018,
+    "panelWeek": 9,
+    "allMonitors": [
+      {
+        "maker": "AUO",
+        "productCode": "223D",
+        "modelName": null,
+        "year": 2018,
+        "week": 9,
+        "sizeInches": 14.0,
+        "internal": true
+      }
+    ]
+  },
+  "gpu": {
+    "name": "Intel(R) UHD Graphics 620",
+    "all": [
+      "Intel(R) UHD Graphics 620"
+    ]
+  },
+  "wireless": {
+    "wifiAdapter": "Intel(R) Dual Band Wireless-AC 8265",
+    "radioTypes": [
+      "802.11b",
+      "802.11g",
+      "802.11n",
+      "802.11a",
+      "802.11ac"
+    ],
+    "bluetoothPresent": true,
+    "bluetoothVersion": "4.2"
+  },
+  "windows": {
+    "edition": "Windows 11 Pro",
+    "version": "24H2",
+    "build": "26100.4652",
+    "installDate": "2025-03-02",
+    "activated": true,
+    "licenceChannel": "OEM:DM",
+    "latestUpdateDate": "2026-12-09",
+    "secureBoot": true,
+    "tpmPresent": true,
+    "tpmVersion": "2.0",
+    "bitlockerC": "Off",
+    "bitlockerCVolumeStatus": "FullyDecrypted",
+    "defenderInstalled": true,
+    "defenderRealTimeProtection": true,
+    "antivirusProducts": [
+      "Windows Defender"
+    ]
+  },
+  "security": {
+    "domainJoined": false,
+    "azureAdJoined": false,
+    "mdmEnrolled": false,
+    "remoteAccessApps": [
+      "AnyDesk [installed]"
+    ],
+    "remoteDesktopEnabled": false,
+    "uacEnabled": true,
+    "biosPasswordSet": null,
+    "computrace": null,
+    "computraceAgentFilePresent": false
+  },
+  "stability": {
+    "logCoverageDays": 212.3,
+    "windowDays": 30,
+    "windowStart": "2026-11-15",
+    "unexpectedShutdowns": 0,
+    "blueScreens": 2,
+    "diskErrors": 0,
+    "wheaErrors": 0,
+    "wheaByEventId": {},
+    "lastUnexpectedShutdown": null,
+    "lastBlueScreen": "2026-12-02"
+  },
+  "notes": [
+    "system.machineType: machine type is only derivable on Lenovo (first 4 characters of the model number); this is not a Lenovo",
+    "security.biosPasswordSet: Lenovo_BiosPasswordSettings unavailable (not a Lenovo, or WMI BIOS interface missing)",
+    "security.computrace: this BIOS lists no Absolute/Computrace setting through Lenovo_BiosSetting, so the BIOS state is not readable"
+  ]
+}/*__SCAN_END__*/;
+const notes = /*__NOTES__*/{
+  "model": "Dell Latitude 5490",
+  "madeYear": 2018,
+  "madeBasis": "Dell released the Latitude 5490 in 2018.",
+  "cpu": {
+    "goodFor": "Handles everyday work, many browser tabs and light photo editing. Heavy video editing and new games will feel slow."
+  }
+}/*__NOTES_END__*/;
+</script>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body,h1,h2,h3,p,dl,dd,ol{margin:0}
+body{font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a,button{color:inherit;text-decoration:none}
+button{font:inherit;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center;gap:9px}
+button:hover,footer a:hover{text-decoration:underline}
+svg{display:block;flex-shrink:0}
+ol{list-style:none;padding:0}
+.weak{--color:var(--red)}.healthy{--color:var(--green)}.ageing{--color:var(--amber)}.info,.manual{--color:var(--muted)}
+.status,.counts span,footer a{display:inline-flex;align-items:center;gap:8px}
+.status{color:var(--color);font-weight:550;white-space:nowrap}
+.status:before,.counts span:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--color)}
+.counts{display:flex;align-items:center;gap:24px}
+.manual:before,.info:before{background:none;border:1.5px solid currentColor}
+.row{display:grid;align-items:center;line-height:1.25}
+.row svg:last-child{color:var(--muted);justify-self:end}
+.row:hover b{text-decoration:underline;text-underline-offset:4px}
+.brief,dt,p,ol span,small,footer{color:var(--muted)}
+dl{display:grid;font-variant-numeric:tabular-nums}
+dl>div{border-top:1px solid var(--line)}
+dd{font-weight:500}
+small{display:block;font-weight:400}
+footer{display:flex;justify-content:space-between;align-items:center;font-size:14px;border-top:1px solid var(--line);padding:24px 0 30px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--paper:#171716;--ink:#f5f4ef;--muted:#aaa9a4;--line:#373735;--red:#ff8174;--green:#81c7a2;--amber:#edb762}
+.wrap{width:min(88%,1540px);margin:auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap,header b,nav,.title,h2,.summary small{display:flex;align-items:center}
+header .wrap{height:clamp(72px,5.5vw,98px);gap:25px;font-size:clamp(15px,1.13vw,19px)}
+header b{gap:13px;font-weight:560;font-size:1.25em;letter-spacing:-.025em}
+nav{gap:2em;margin:auto;font-weight:470}
+nav a,header span{color:var(--muted)}
+nav a:hover{color:var(--ink)}
+header span{border-right:1px solid #484847;padding-right:25px}
+main.wrap{display:grid;grid-template-columns:37% 1fr;column-gap:5.1%;align-items:start;padding-top:clamp(36px,3.3vw,66px)}
+aside{position:sticky;top:42px;text-align:center;padding:1px 0 8px}
+h1{font-size:clamp(29px,2.6vw,48px);font-weight:530;line-height:1.2;letter-spacing:-.04em}
+aside p{font-size:clamp(15px,1.17vw,20px);margin-top:9px}
+.dial{position:relative;margin:clamp(32px,2.8vw,54px) auto clamp(24px,2.1vw,40px);width:85%;max-width:520px;--grade:var(--amber)}
+.dial.g-good{--grade:var(--green)}.dial.g-poor{--grade:var(--red)}
+.dial svg{width:100%}
+.dial path{stroke:#424240}
+.dial path.on{stroke:var(--grade)}
+.grade{position:absolute;inset:0;display:flex;align-items:center;flex-direction:column;font-size:clamp(16px,1.26vw,22px);letter-spacing:.005em;padding-top:23%;color:var(--muted)}
+.grade strong{color:var(--ink);font-size:clamp(102px,8.7vw,157px);letter-spacing:-.048em;font-weight:500;line-height:.98;margin:3px 0 2px -.04em}
+.grade b{font-weight:500;font-size:clamp(29px,2.4vw,42px);line-height:1.25;margin-top:6%;color:var(--grade);letter-spacing:-.025em}
+.summary{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding-top:clamp(21px,1.95vw,42px);font-size:clamp(16px,1.26vw,22px)}
+.summary.one{grid-template-columns:1fr}
+.summary strong{display:block;font-weight:500;letter-spacing:-.046em;font-size:clamp(45px,3.96vw,72px);line-height:1.1;margin:6px 0}
+.summary strong em{font-style:normal;font-size:.65em}
+.summary small{justify-content:center;gap:6px;font-size:.9em}
+.summary a{border-left:1px solid var(--line)}
+.summary a strong,.summary a small{color:var(--color)}
+.summary a:hover small{text-decoration:underline}
+.results{border-left:1px solid var(--line);padding-left:8.1%;min-width:0}
+.title{justify-content:space-between}
+h2{font-weight:530;font-size:clamp(25px,2vw,37px);letter-spacing:-.035em;gap:14px}
+.counts{gap:1.3em;font-size:clamp(14px,1.11vw,20px)}
+.overview .title{margin-bottom:clamp(18px,1.5vw,32px)}
+.overview{padding-bottom:clamp(50px,4vw,86px)}
+.row{grid-template-columns:7% 25% 1fr 21% 4%;height:clamp(51px,4vw,73px);font-size:clamp(15px,1.2vw,20px);border-top:1px solid var(--line)}
+.row b{font-weight:500;letter-spacing:-.015em}
+.row .status{font-weight:470;font-size:.94em;justify-self:end}
+.row svg:first-child{color:#d0d0cc}
+.row.weak b,.row.weak svg:first-child,.row.weak .brief{color:var(--red)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row:hover{background:#222220}
+article,section.block{border-top:1px solid #51514f;padding:30px 0 36px}
+h3{font-weight:400;letter-spacing:-.023em;font-size:21px;line-height:1.35;margin:14px 0 0}
+article p,section.block>p{margin-top:7px}
+.power{height:8px;background:var(--line);margin-top:22px}
+.power div{height:100%;background:var(--color)}
+dl{grid-template-columns:1fr 1fr;margin-top:19px;column-gap:24px;font-size:15px;line-height:1.35}
+dl.one{grid-template-columns:1fr}
+dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0}
+dd{text-align:right}
+ol{margin-top:20px}
+li{display:grid;grid-template-columns:24% 1fr;padding:12px 0 12px 23px;position:relative}
+li:before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:#565653}
+li:first-child:before{top:22px}
+li:last-child:before{bottom:calc(100% - 22px)}
+li:after{content:"";position:absolute;left:-4px;top:19px;border-radius:50%;width:9px;height:9px;background:var(--ink)}
+li b{font-weight:550}
+li span{grid-column:2;margin-top:3px;font-size:15px}
+.checklist{display:grid;grid-template-columns:1fr 1fr;column-gap:30px;margin-top:22px}
+.checklist button{text-align:left;gap:14px;padding:14px 0;border-top:1px solid var(--line);font-weight:500}
+.checklist button svg:last-child{margin-left:auto;color:var(--muted)}
+.checklist button.pass small{color:var(--green)}
+.checklist button.fail small{color:var(--red)}
+.sum{margin-top:19px;font-size:15px;font-variant-numeric:tabular-nums}
+.sum div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line)}
+.sum div span:last-child{font-weight:500}
+.sum div.total{border-top:1px solid #7a7a76;font-size:17px}
+.sum div.total span{font-weight:550}
+dialog{background:var(--paper);color:var(--ink);border:1px solid #51514f;padding:32px 34px 28px;width:min(1080px,94vw);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.74)}
+dialog h2{font-size:28px}
+dialog p{margin-top:8px;font-size:17px}
+.act{display:flex;gap:12px;margin-top:26px;align-items:center;flex-wrap:wrap}
+.act button{border:1px solid #5d5d5a;padding:11px 18px;font-weight:500}
+.act button:hover{text-decoration:none;background:#242422}
+.act button.yes{border-color:var(--green);color:var(--green)}
+.act button.no{border-color:var(--red);color:var(--red)}
+.act output{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+.kb{display:flex;flex-direction:column;gap:6px;margin-top:24px}
+.kb div{display:flex;gap:6px}
+.kb kbd{flex:var(--w,1) 1 0;min-width:0;height:46px;display:grid;place-items:center;border:1px solid #4a4a47;font:500 13px/1 inherit;font-family:inherit;color:var(--muted)}
+.kb kbd.hit{background:var(--green);border-color:var(--green);color:#10140f}
+#paint{position:fixed;inset:0;z-index:30;display:none;cursor:pointer}
+#paint.open{display:block}
+#paint span{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);font-size:15px;color:#888;mix-blend-mode:difference}
+video{width:100%;max-height:52vh;background:#000;margin-top:22px;border:1px solid var(--line)}
+@media(min-width:1650px){dl,article p,li,li span,.status,.checklist button,.sum{font-size:18px}h3{font-size:25px}}
+@media(max-width:1210px){.wrap{width:93%}.results{padding-left:5%}main.wrap{column-gap:3%}.grade{padding-top:21%}.grade strong{font-size:8.7vw}.row{font-size:14px}.counts{gap:12px}dl>div{display:block}dd{text-align:left;margin-top:4px}}
+@media(max-width:990px){nav{display:none}header b{margin-right:auto}main.wrap{grid-template-columns:1fr;width:90%}aside{position:static;max-width:460px;margin:0 auto 36px;width:100%}.dial{width:340px;max-width:100%}.grade strong{font-size:98px}.results{border:0;padding:0}.row{font-size:16px}}
+@media(max-width:620px){header span,.brief{display:none}header b{font-size:16px;gap:7px}header .wrap{font-size:14px;gap:8px}.row{grid-template-columns:10% 1fr auto 6%}.overview .title{flex-wrap:wrap;gap:12px}.counts{gap:18px}dl,.checklist{grid-template-columns:1fr}li{grid-template-columns:1fr}li span{grid-column:1}aside p{font-size:14px}.summary{font-size:15px}}
+@media print{button,footer a,.row svg:last-child,#tests{display:none}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}article,li{break-inside:avoid}aside{position:static}main.wrap{display:block}.grade strong{font-size:100px}}
+</style>
+</head>
+<body><div id="top"></div><div id="paint"><span>Click to change colour</span></div><dialog id="dlg"></dialog>
+<script>
+/*RULES*/
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+const day = s=>{ const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s||""); return m?`${+m[3]} ${MONTHS[m[2]-1]} ${m[1]}`:null }
+const monthYear = s=>{ const m = /^(\d{4})-(\d{2})/.exec(s||""); return m?`${MONTHS[m[2]-1]} ${m[1]}`:null }
+const yearOf = s=>{ const m = /^(\d{4})/.exec(s||""); return m?+m[1]:null }
+const num = n=>Number(n).toLocaleString("en-US")
+const dur = min=>{ if(min==null) return null; const h = Math.floor(min/60), m = Math.round(min%60); return h?`${h} h ${m} min`:`${m} min` }
+const plural = (n,w)=>`${n} ${w}${n===1?"":"s"}`
+const cap = s=>s&&s===s.toUpperCase()?s.charAt(0)+s.slice(1).toLowerCase():s
+const tidy = s=>String(s||"").replace(/\((R|TM|C)\)/gi,"").replace(/\s+/g," ").trim()
+const ordinal = n=>n+(n%100>10&&n%100<14?"th":["th","st","nd","rd"][n%10]||"th")
+const yes = (v,a,b)=>v==null?null:v?a:b
+const crashes = n=>n===1?"1 crash":`${n} crashes`
+
+function cpuInfo(name){
+  const full = tidy(name).replace(/\bCPU\b/i,"").replace(/@.*$/,"").replace(/\s+/g," ").trim()
+  const out = {full,short:full,gen:null,genLabel:null,year:null,vendor:/AMD/i.test(full)?"AMD":/Intel/i.test(full)?"Intel":null,w11:null}
+  let m = /Core\s+(i[3579])[- ](\d{4,5})/i.exec(full)
+  if(m){
+    const d = m[2], g = d.length===5||d[0]==="1"?+d.slice(0,2):+d[0]
+    out.short = "Core "+m[1]; out.gen = g; out.genLabel = ordinal(g)+" generation"
+    out.year = {2:2011,3:2012,4:2013,5:2015,6:2015,7:2016,8:2017,9:2018,10:2019,11:2020,12:2021,13:2022,14:2023}[g]||null
+    out.w11 = g>=8
+    return out
+  }
+  m = /Ryzen\s+(\d)\s+(?:PRO\s+)?(\d)\d{3}/i.exec(full)
+  if(m){
+    const s = +m[2]
+    out.short = "Ryzen "+m[1]; out.gen = s; out.genLabel = s+"000 series"
+    out.year = {1:2017,2:2018,3:2019,4:2020,5:2021,6:2022,7:2023,8:2024}[s]||null
+    out.w11 = s>=2
+    return out
+  }
+  if(/Core\s+Ultra/i.test(full)){ out.short = "Core Ultra"; out.w11 = true }
+  return out
+}
+
+function diskSize(gib){
+  if(gib==null) return null
+  const gb = gib*1073741824/1e9
+  const sizes = [32,64,120,128,240,250,256,320,480,500,512,750,960,1000,1024,2000,2048,4000]
+  const near = sizes.reduce((a,b)=>Math.abs(b-gb)<Math.abs(a-gb)?b:a)
+  const v = Math.abs(near-gb)/gb<0.06?near:Math.round(gb)
+  return v>=1000?{n:+(v/1000).toFixed(v%1000?1:0),u:"TB"}:{n:v,u:"GB"}
+}
+
+function makeReport(scan,notes){
+  const S = scan, N = notes||{}, sys = S.system||{}, meta = S.meta||{}
+  const scanYear = yearOf(meta.scannedAt)||new Date().getFullYear()
+  const cpu = S.cpu||{}, ci = Object.assign(cpuInfo(cpu.name),N.cpu||{})
+  const facts = list=>list.filter(f=>f&&f[1]!=null&&f[1]!=="")
+  const parts = {}, scoring = []
+  const built = /^\d{4}-\d{2}/.test(N.built||"")?N.built:null
+  const madeYear = (built?yearOf(built):null)||N.madeYear||(ci.year?ci.year+1:null)
+  const scanDate = /^\d{4}-\d{2}-\d{2}/.test(meta.scannedAt||"")?new Date(meta.scannedAt.slice(0,10)):new Date()
+  const age = built?Math.max(0,Math.round((scanDate-new Date(built.length===7?built+"-15":built.slice(0,10)))/31557600000)):madeYear?Math.max(0,scanYear-madeYear):null
+  const madeLabel = built?"Built in "+monthYear(built):madeYear?"Made around "+madeYear:null
+
+  const bat = S.battery||{}
+  if(bat.designMWh&&bat.fullChargeMWh){
+    const h = Math.min(100,Math.round(bat.fullChargeMWh/bat.designMWh*100))
+    const state = h>=80?"healthy":h>=50?"ageing":"weak"
+    const chem = {LION:"Lithium-ion",LIP:"Lithium polymer",LI:"Lithium-ion",NIMH:"Nickel metal hydride"}[String(bat.chemistry||"").toUpperCase()]||bat.chemistry
+    parts.battery = {name:"Battery",state,brief:`${h}% of original capacity`,value:h+"%",unit:"capacity left",bar:h/100,
+      headline:bat.runtimeAtFullChargeNowMinutes!=null?`A full charge now lasts about ${dur(bat.runtimeAtFullChargeNowMinutes)}.`:`It holds ${h}% of the charge it had when new.`,
+      facts:facts([["Full capacity now",(bat.fullChargeMWh/1000).toFixed(1)+" Wh"],["Original capacity",(bat.designMWh/1000).toFixed(1)+" Wh"],
+        ["Runtime now",bat.runtimeAtFullChargeNowMinutes!=null?"About "+dur(bat.runtimeAtFullChargeNowMinutes):null],
+        ["Runtime when new",bat.runtimeAtDesignCapacityMinutes!=null?"About "+dur(bat.runtimeAtDesignCapacityMinutes):null],
+        ["Charge cycles",bat.cycleCount!=null?num(bat.cycleCount):null],["Charge right now",bat.chargePercent!=null?bat.chargePercent+"%":null],
+        ["Battery",[bat.maker,bat.name].filter(Boolean).join(" ")||null],["Type",chem],["Made",day(bat.manufactureDate)]])}
+    if(h<100) scoring.push([`Battery holds ${h}% of its original charge`,-Math.round(0.35*(100-h))])
+  } else if(S.battery&&!(S.notes||[]).some(n=>/no battery present/i.test(n))){
+    parts.battery = {name:"Battery",state:"info",brief:"Could not be read",value:"–",unit:"battery",headline:"The battery did not report its capacity.",facts:[]}
+  }
+
+  if(cpu.name){
+    const old = ci.year?scanYear-ci.year:null
+    const state = cpu.throttled?"weak":(cpu.cores<=2||(old!=null&&old>=8))?"ageing":"healthy"
+    const flat = cpu.temperatureRestC!=null&&cpu.temperatureLoadC!=null&&Math.abs(cpu.temperatureLoadC-cpu.temperatureRestC)<1
+    const ghz = v=>v?(v/1000).toFixed(1)+" GHz":null
+    parts.cpu = {name:"Processor",state,brief:`${ci.short} · ${cpu.throttled?"Slows down under load":"Runs at full speed"}`,
+      value:cpu.baseMHz?(cpu.baseMHz/1000).toFixed(1):String(cpu.cores),unit:cpu.baseMHz?"GHz":"cores",
+      headline:cpu.throttled?"This processor slows down when it works hard.":state==="ageing"?"An older processor that still runs at full speed.":"The processor runs at full speed.",
+      note:ci.goodFor||(cpu.cores<=2?"Fine for browsing, office work and video calls. Video editing and games will feel slow.":cpu.cores<=4?"Handles everyday work and light creative tasks.":"Handles demanding work."),
+      facts:facts([["Processor",ci.full],["Generation",ci.genLabel?ci.genLabel+(ci.year?` · Released in ${ci.year}`:""):null],
+        ["Cores and threads",`${plural(cpu.cores,"core")} · ${plural(cpu.threads,"thread")}`],["Rated speed",ghz(cpu.baseMHz)],
+        ["Speed under full load",cpu.effectiveMHzLoad?`${ghz(cpu.effectiveMHzLoad)} for ${cpu.loadTestSeconds} seconds`:null],
+        ["Slows down under load",yes(cpu.throttled,"Yes","No")],
+        flat?["Temperature",`${Math.round(cpu.temperatureRestC)} °C on the case sensor, which did not react to load`]:["Temperature at rest",cpu.temperatureRestC!=null?Math.round(cpu.temperatureRestC)+" °C":null],
+        flat?null:["Temperature under load",cpu.temperatureLoadC!=null?Math.round(cpu.temperatureLoadC)+" °C":null],
+        ["Built-in graphics",S.gpu&&S.gpu.name?tidy(S.gpu.name):null]])}
+    if(cpu.throttled) scoring.push(["Processor slows down under load",-8])
+    if(cpu.cores<=2) scoring.push([`Processor has only ${plural(cpu.cores,"core")}`,-4])
+  }
+
+  const win = S.windows||{}
+  if(win.edition){
+    const is11 = /Windows 11/i.test(win.edition), end = N.windows10End||"October 2027"
+    if(is11) parts.support = {name:"Windows 11",state:"healthy",brief:"Running Windows 11",value:"11",unit:"Windows",headline:"This laptop runs the current Windows.",facts:[["Installed",win.edition]]}
+    else if(ci.w11==null) parts.support = {name:"Windows 11",state:"info",brief:"Not determined",value:"?",unit:"Windows 11",headline:"Windows 11 support could not be worked out for this processor.",facts:[]}
+    else {
+      const blocks = [ci.w11?null:"Unsupported processor",win.tpmPresent===false||(win.tpmVersion&&!/^2/.test(win.tpmVersion))?"No TPM 2.0 security chip":null].filter(Boolean)
+      if(blocks.length){
+        parts.support = {name:"Windows 11",state:"ageing",brief:blocks[0].replace("Unsupported processor","Processor unsupported"),value:end.replace(/^(\w{3})\w*/,"$1"),unit:"Windows 10 updates end",
+          headline:ci.w11?"This laptop cannot run Windows 11.":"This processor doesn’t support Windows 11.",
+          facts:[["Windows 11 compatibility",blocks.join(" · ")],["Windows 10 security updates","Available until "+end]]}
+        scoring.push(["Cannot run Windows 11",-5])
+      } else parts.support = {name:"Windows 11",state:"healthy",brief:"Can be upgraded",value:"Ready",unit:"for Windows 11",headline:"This laptop can be upgraded to Windows 11.",
+        note:win.secureBoot===false?"Secure Boot is switched off and has to be switched on first.":null,facts:[["Windows 11 compatibility","Supported"]]}
+    }
+  }
+
+  const all = (S.disks&&S.disks.physical)||[], d = all.find(x=>x.hostsC)||all[0]
+  if(d){
+    const sz = diskSize(d.sizeGB), vols = (S.disks.volumes)||[]
+    const free = vols.reduce((a,v)=>a+(v.freeGB||0),0), total = vols.reduce((a,v)=>a+(v.sizeGB||0),0)
+    const bad = d.health&&d.health!=="Healthy", errs = (d.readErrors||0)+(d.writeErrors||0)
+    const state = bad||d.wearPercent>=80?"weak":(d.wearPercent>=50||d.type==="HDD"||errs>0)?"ageing":"healthy"
+    const swapped = d.powerOnHours!=null&&age>=4&&d.powerOnHours<3000
+    const label = sz?`${sz.n} ${sz.u}`:"", kind = d.type||"drive"
+    parts.disk = {name:"Disk",state,brief:`${label} ${kind} · ${d.wearPercent!=null?d.wearPercent+"% wear":d.health||""}`.trim(),value:sz?String(sz.n):"–",unit:`${sz?sz.u:""} ${kind}`.trim(),
+      headline:bad?"The drive reports a health problem.":d.type==="HDD"?"A hard disk: it works, but it is far slower than an SSD.":errs>0?"The drive has recorded errors.":"The drive reports no wear and no errors.",
+      note:N.original&&N.original.disk?`It left the factory with a ${N.original.disk} drive, so this one was fitted later.${d.powerOnHours!=null?` It has ${num(d.powerOnHours)} hours of use.`:""}`:swapped?`With only ${num(d.powerOnHours)} hours of use, it is not the original drive. It was fitted long after the laptop was made.`:null,
+      facts:facts([["Drive",d.model],["Type",[label,d.bus,d.type].filter(Boolean).join(" ")],["Reported health",d.health],["Wear",d.wearPercent!=null?d.wearPercent+"%":null],
+        ["Read errors",d.readErrors!=null?num(d.readErrors):null],["Write errors",d.writeErrors!=null?num(d.writeErrors):null],
+        ["Temperature",d.temperatureC!=null?d.temperatureC+" °C":null],["Hours in use",d.powerOnHours!=null?num(d.powerOnHours):null],
+        ["Free space",total?`${Math.round(free)} GB of ${Math.round(total)} GB`:null],["Read speed",S.disks.sequentialReadMBpsC?Math.round(S.disks.sequentialReadMBpsC)+" MB/s":null],
+        ["Other drives",all.length>1?String(all.length-1):null]]),swapped}
+    if(bad) scoring.push(["Drive reports a health problem",-40])
+    if(d.wearPercent>0) scoring.push([`Drive is ${d.wearPercent}% worn`,-Math.round(0.3*d.wearPercent)])
+    if(d.type==="HDD") scoring.push(["Hard disk instead of an SSD",-6])
+    if(errs>0) scoring.push(["Drive has recorded errors",-10])
+  }
+
+  const mem = S.memory||{}
+  if(mem.totalGB){
+    const st = mem.sticks||[], same = st.length&&st.every(s=>s.sizeGB===st[0].sizeGB&&s.maker===st[0].maker)
+    const freeSlots = mem.slotsTotal!=null&&mem.slotsUsed!=null?mem.slotsTotal-mem.slotsUsed:null
+    const state = mem.memoryErrorEvents>0?"weak":mem.totalGB<8?"ageing":"healthy"
+    parts.ram = {name:"Memory",state,brief:`${Math.round(mem.totalGB)} GB · ${mem.memoryErrorEvents>0?plural(mem.memoryErrorEvents,"error"):"No errors"}`,value:String(Math.round(mem.totalGB)),unit:"GB installed",
+      headline:mem.memoryErrorEvents>0?"Windows has recorded memory errors.":freeSlots>0?`${plural(freeSlots,"memory slot")} ${freeSlots===1?"is":"are"} free for an upgrade.`:mem.slotsTotal===2?"Both memory slots are in use.":"All memory slots are in use.",
+      note:mem.totalGB<8?"Under 8 GB feels slow with a few browser tabs open.":null,
+      facts:facts([["Installed",st.length?(same?`${st.length} × ${st[0].sizeGB} GB ${st[0].maker||""}`.trim():st.map(s=>s.sizeGB+" GB").join(" + ")):null],
+        ["Memory type",st.length?[st[0].type,st[0].speedMHz?st[0].speedMHz+" MHz":null].filter(Boolean).join(" · "):null],
+        ["Usable memory",mem.usableGB?mem.usableGB.toFixed(1)+" GB":null],["Slots in use",mem.slotsTotal?`${mem.slotsUsed} of ${mem.slotsTotal}`:null],
+        ["Maximum supported",mem.maxGB?mem.maxGB+" GB":null],["Recorded errors",mem.memoryErrorEvents!=null?(mem.memoryErrorEvents?num(mem.memoryErrorEvents):"None"):null]])}
+    if(mem.memoryErrorEvents>0) scoring.push(["Memory errors recorded",-15])
+    if(mem.totalGB<8) scoring.push(["Less than 8 GB of memory",-5])
+  }
+
+  if(win.edition){
+    const ch = win.licenceChannel||"", volume = /Volume/i.test(ch)
+    const state = win.activated===false?"weak":win.activated==null?"info":"healthy"
+    parts.os = {name:"Windows",state,brief:`${win.edition} · ${win.activated===false?"Not activated":win.activated?"Activated":"Licence unknown"}`,value:win.edition.replace(/^Windows\s+/,""),unit:"Windows",
+      headline:win.activated===false?"This copy of Windows is not activated.":volume?"Windows is activated with a company licence.":win.activated?"Windows is genuine and activated.":"The Windows licence could not be read.",
+      facts:facts([["Operating system",win.edition],["Version",[win.version,win.build?`build ${win.build}`:null].filter(Boolean).join(" · ")],
+        ["Licence",/^OEM:DM/i.test(ch)?"Built into this laptop":/Retail/i.test(ch)?"Retail key":volume?"Company volume licence":ch||null],
+        ["Installed on",day(win.installDate)],["Latest update",day(win.latestUpdateDate)]])}
+    if(win.activated===false) scoring.push(["Windows is not activated",-5])
+  }
+
+  const sec = S.security
+  if(sec){
+    const av = win.antivirusProducts||[], noAv = win.defenderRealTimeProtection===false&&av.length===0
+    const managed = sec.domainJoined||sec.azureAdJoined||sec.mdmEnrolled
+    const tracked = /enable|activat/i.test(sec.computrace||"")||sec.computraceAgentFilePresent===true
+    const apps = sec.remoteAccessApps||[], uacOff = sec.uacEnabled===false
+    const state = managed||tracked||noAv?"weak":(apps.length||sec.biosPasswordSet||uacOff)?"ageing":"healthy"
+    const lead = managed?["An organisation manages this laptop.","Company lock","Locked","by a company"]:tracked?["Anti-theft tracking is active on this laptop.","Tracking active","Tracked","anti-theft"]:
+      noAv?["No antivirus is protecting this laptop.","No antivirus","0","antivirus apps"]:apps.length?["A remote-control app is installed.","Remote-control app",String(apps.length),"remote app"+(apps.length===1?"":"s")]:
+      sec.biosPasswordSet?["A startup password is set in the BIOS.","Startup password set","Set","BIOS password"]:uacOff?["Windows permission prompts are switched off.","Permission prompts off","Off","permission prompts"]:["No company lock or remote access found.","No company lock",win.tpmVersion?"TPM "+win.tpmVersion:"Clear",win.tpmVersion?"security chip":"no locks"]
+    parts.security = {name:"Security",state,brief:lead[1],value:lead[2],unit:lead[3],headline:lead[0],
+      note:noAv?(win.defenderInstalled===false?`Windows Defender, the antivirus built into Windows, is missing from this copy of Windows${win.bitlockerC==="NotInstalled"?", and so is BitLocker":""}. That points to a modified copy of Windows. A clean install from Microsoft’s own tool brings them back.`:"Windows Defender is switched off and no other antivirus is installed.")+(uacOff?" Windows permission prompts (UAC) are switched off too, so programs can make changes without asking.":""):
+        uacOff&&!managed&&!tracked?"With permission prompts (UAC) off, programs can make system changes without asking. Turn them back on in Windows settings.":
+        managed?"A company or school can lock or wipe a laptop it manages. Ask the seller to remove it.":null,
+      facts:facts([["Antivirus",av.length?av.join(", "):win.defenderRealTimeProtection?"Windows Defender, on":win.defenderInstalled===false?"None · Windows Defender missing":"None active"],
+        ["Company lock",yes(sec.domainJoined||sec.azureAdJoined,"Present","None")],["Remote management",yes(sec.mdmEnrolled,"Enrolled","None")],
+        ["Remote-control apps",apps.length?apps.join(", "):"None"],["Remote Desktop",yes(sec.remoteDesktopEnabled,"On","Off")],["Permission prompts (UAC)",yes(sec.uacEnabled,"On","Off")],
+        ["Startup password (BIOS)",yes(sec.biosPasswordSet,"Set","None set")],["Anti-theft tracking",sec.computrace?(tracked?"Active":"Off"):null],
+        ["Security chip",win.tpmPresent===false?"None":win.tpmVersion?"TPM "+win.tpmVersion:null],["Secure Boot",yes(win.secureBoot,"On","Off")],
+        ["Drive encryption (BitLocker)",win.bitlockerC==="NotInstalled"?"Missing from this copy of Windows":win.bitlockerC==="On"?"On":win.bitlockerC?"Off":null]])}
+    if(managed) scoring.push(["Managed by an organisation",-15])
+    if(tracked) scoring.push(["Anti-theft tracking is active",-15])
+    if(noAv) scoring.push(["No antivirus protection",-5])
+    if(sec.biosPasswordSet) scoring.push(["Startup password is set",-5])
+    if(uacOff) scoring.push(["Permission prompts (UAC) are switched off",-3])
+  }
+
+  const stb = S.stability
+  if(stb&&stb.windowDays!=null){
+    const bs = stb.blueScreens||0, us = stb.unexpectedShutdowns||0, hw = (stb.wheaErrors||0)+(stb.diskErrors||0), days = Math.round(stb.windowDays)
+    const state = bs>=3?"weak":(bs>0||hw>0||us>=3)?"ageing":"healthy"
+    parts.stability = {name:"Stability",state,brief:bs||us?[bs?crashes(bs):null,us?plural(us,"sudden shutdown"):null].filter(Boolean).join(" · "):`No crashes in ${days} days`,
+      value:String(bs),unit:bs===1?"crash":"crashes",
+      headline:!bs&&!us?`No crashes or sudden shutdowns in ${days} days.`:!bs?`No crashes, and ${plural(us,"sudden shutdown")} in ${days} days.`:`${crashes(bs)} in ${days} days.`,
+      note:us&&!bs?"A sudden shutdown is also recorded when the power button is held down or the battery runs out.":null,
+      facts:facts([["Period checked",`Last ${days} days`],["Crashes (blue screens)",String(bs)],["Sudden shutdowns",us?`${us} · last on ${day(stb.lastUnexpectedShutdown)}`:"0"],
+        ["Disk errors",String(stb.diskErrors||0)],["Hardware errors",String(stb.wheaErrors||0)]])}
+    if(bs) scoring.push([`${crashes(bs)} in ${days} days`,-Math.min(15,5*bs)])
+    if(us>=3) scoring.push([`${us} sudden shutdowns in ${days} days`,-5])
+  }
+
+  const dsp = S.display||{}
+  let size = null
+  if(dsp.sizeInches){ const r = Math.round(dsp.sizeInches); size = Math.abs(dsp.sizeInches-r)<=0.15?r:dsp.sizeInches }
+  if(dsp.widthPx){
+    const res = {"1366x768":"HD","1600x900":"HD+","1920x1080":"Full HD","1920x1200":"Full HD+","2560x1440":"QHD","2560x1600":"QHD+","3840x2160":"4K"}[`${dsp.widthPx}x${dsp.heightPx}`]||`${dsp.widthPx} × ${dsp.heightPx}`
+    parts.screen = {name:"Screen",state:"manual",brief:[size?size+"-inch":null,res].filter(Boolean).join(" · "),value:size?size+"″":res,unit:size?res:"screen",
+      headline:"The screen needs a quick look from you.",note:"Only a person can spot dead dots, lines or patches.",
+      facts:facts([["Screen size",size?size+" inches":null],["Resolution",`${dsp.widthPx} × ${dsp.heightPx}`+(/^\d+ . \d+$/.test(res)?"":` · ${res}`)],["Refresh rate",dsp.refreshHz?dsp.refreshHz+" Hz":null],
+        ["Panel",[dsp.panelMaker,dsp.panelProductCode].filter(Boolean).join(" ")||null],["Panel dated",dsp.panelYear?(dsp.panelWeek?`Week ${dsp.panelWeek} of ${dsp.panelYear}`:String(dsp.panelYear)):null],["Dead dots","Not checked yet"]])}
+  }
+
+  const wl = S.wireless
+  if(wl&&(wl.wifiAdapter||wl.bluetoothPresent)){
+    const rt = (wl.radioTypes||[]).join(" "), wifi = /802\.11be/.test(rt)?"Wi-Fi 7":/802\.11ax/.test(rt)?"Wi-Fi 6":/802\.11ac/.test(rt)?"Wi-Fi 5":/802\.11n/.test(rt)?"Wi-Fi 4":wl.wifiAdapter?"Wi-Fi":null
+    const bt = wl.bluetoothPresent?"Bluetooth"+(wl.bluetoothVersion?" "+wl.bluetoothVersion:""):null
+    parts.wireless = {name:"Wireless",state:"info",brief:[wifi,bt].filter(Boolean).join(" · "),value:wifi||"Bluetooth",unit:"wireless",
+      headline:[wifi,bt].filter(Boolean).join(" and ")+(wifi&&bt?" are fitted.":" is fitted."),
+      facts:facts([["Wi-Fi adapter",wl.wifiAdapter?tidy(wl.wifiAdapter):null],["Bluetooth",wl.bluetoothPresent?(wl.bluetoothVersion?"Version "+wl.bluetoothVersion:"Present"):"None"]])}
+  }
+
+  if(age>3) scoring.push([`About ${age} years old`,-Math.min(10,age-3)])
+  const score = Math.max(0,100+scoring.reduce((a,s)=>a+s[1],0))
+  const grade = score>=85?"Excellent":score>=70?"Good":score>=50?"Fair":"Poor"
+  const rank = {weak:0,ageing:1,healthy:2,manual:3,info:4}
+  const ordered = {}
+  Object.entries(parts).sort((a,b)=>rank[a[1].state]-rank[b[1].state]).forEach(([k,v])=>ordered[k]=v)
+  const focus = Object.keys(ordered).find(k=>ordered[k].state==="weak")||Object.keys(ordered).find(k=>ordered[k].state==="ageing")||null
+
+  const ev = []
+  if(ci.year) ev.push([ci.year,0,String(ci.year),"Processor released",`${ci.vendor||"The maker"} introduced this processor design.`])
+  if(dsp.panelYear) ev.push([dsp.panelYear,dsp.panelWeek?dsp.panelWeek/4.4:6,String(dsp.panelYear),"Screen panel dated",`The screen reports ${dsp.panelWeek?"week "+dsp.panelWeek+" of ":""}${dsp.panelYear}.`])
+  const when = s=>[yearOf(s),+s.slice(5,7)+(s.length>=10?+s.slice(8,10)/40:0)]
+  if(built) ev.push([...when(built),built.length>=10?day(built):monthYear(built),"Laptop built",N.builtBasis||"Build date from the maker\u2019s records."])
+  else if(madeYear) ev.push([madeYear,5,(N.madeYear?"":"About ")+madeYear,N.madeYear?"Laptop model released":"Laptop made",N.madeBasis||"Estimated from the age of its processor."])
+  if(sys.biosDate) ev.push([yearOf(sys.biosDate),+sys.biosDate.slice(5,7),monthYear(sys.biosDate),"Built-in software updated",`BIOS ${tidy(sys.biosVersion).replace(/.*\(([^)]+)\).*/,"$1").trim()} is dated ${day(sys.biosDate)}.`])
+  if(win.installDate) ev.push([...when(win.installDate),day(win.installDate),"Windows installed",`This copy of ${win.edition} was set up.`])
+  if(stb&&stb.lastUnexpectedShutdown) ev.push([...when(stb.lastUnexpectedShutdown),day(stb.lastUnexpectedShutdown),"Sudden shutdown","Windows recorded that it was not shut down properly."])
+  ;(N.history||[]).forEach(h=>{ const dt = String(h.date||""); if(/^\d{4}/.test(dt)&&h.title) ev.push([yearOf(dt),dt.length>=7?when(dt)[1]:6,dt.length>=10?day(dt):dt.length>=7?monthYear(dt):dt.slice(0,4),h.title,h.text||""]) })
+  ev.push([scanYear,13,day(meta.scannedAt)||String(scanYear),"Health checked","This report was created."])
+  ev.sort((a,b)=>a[0]-b[0]||a[1]-b[1])
+
+  return {
+    model:N.model||[cap(sys.manufacturer),sys.modelName].filter(Boolean).join(" ")||"This laptop",
+    size:size?size+"-inch":null,type:sys.machineType||null,
+    serial:sys.serial?(N.showSerial?sys.serial:sys.serial.slice(0,4)+"••••"):null,
+    made:madeYear,madeLabel,age,date:day(meta.scannedAt)||"",score,grade,parts:ordered,focus,scoring,
+    history:ev.map(e=>[e[2],e[3],e[4]]),
+    checks:[{id:"keyboard",name:"Keyboard"},{id:"screen",name:"Screen",part:"screen",fact:"Dead dots"},{id:"camera",name:"Camera"},{id:"speakers",name:"Speakers"}]
+  }
+}
+/*RULES_END*/
+const report = makeReport(scan,notes)
+const paths = {
+  battery:"M3 6.5h15a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 16V8A1.5 1.5 0 0 1 3 6.5Zm19.5 4v3M5 10v4m3-4v4",
+  disk:"M3 13.5 5.5 5a1 1 0 0 1 1-.7h11a1 1 0 0 1 1 .7l2.5 8.5M4.5 12.5h15q2 0 2 2v3q0 2-2 2h-15q-2 0-2-2v-3q0-2 2-2Zm1.5 3.6h.1m3 0h.1",
+  cpu:"M6 4.5h12q1.5 0 1.5 1.5v12q0 1.5-1.5 1.5H6q-1.5 0-1.5-1.5V6q0-1.5 1.5-1.5ZM9 9h6v6H9zM8 2v2m4-2v2m4-2v2M8 20v2m4-2v2m4-2v2M2 8h2m-2 4h2m-2 4h2m16-8h2m-2 4h2m-2 4h2",
+  ram:"M2 6h20v10h-2v2H4v-2H2ZM6 10v3m4-3v3m4-3v3m4-3v3M8 16v2m4-2v2m4-2v2",
+  screen:"M4 4h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V6q0-2 2-2Zm8 13v3m-4 0h8",
+  os:"M3 4.8 21 2.5v19L3 19.2ZM11 4v16M3 12h18",
+  support:"M12 20V4m-6 6 6-6 6 6M4 16v4h16v-4",
+  security:"M12 2 3.7 5.5v5.2q0 7 8.3 11.3 8.3-4.3 8.3-11.3V5.5L12 2ZM8.5 11.5l2.4 2.4 4.9-5",
+  stability:"M1.7 12h5l3.2-8.5 4.2 17L17 12h5.3",
+  wireless:"M2 8a15.4 15.4 0 0 1 20 0M5.5 11.7a10 10 0 0 1 13 0m-9.7 3.6a5 5 0 0 1 6.4 0M12 19h.01",
+  keyboard:"M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm2 4h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M6 12h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M8 15.5h8",
+  camera:"M4 7h3l2-3h6l2 3h3q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0",
+  speakers:"M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8M19 5q7 7 0 14",
+  part:"M4 4h16v16H4ZM9 9h6v6H9Z",
+  print:"M6 8V3h12v5M6 17H2V9h20v8h-4M6 14h12v7H6Zm12-2.5h.1",
+  next:"M9 6l6 6-6 6", up:"M12 20V4m-6 6 6-6 6 6", arrow:"M5 12h14m-6-6 6 6-6 6"
+}
+const icon = (id,w=22)=>`<svg aria-hidden="true" width="${w}" height="${w}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[id]||paths.part}"/></svg>`
+const states = {healthy:"Healthy",ageing:"Ageing",weak:"Weak",manual:"Check by hand",info:"Detected"}
+const esc = v=>String(v==null?"":v).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))
+const key = "laptop-health:"+report.serial+":"+report.date
+const results = (()=>{try{return JSON.parse(localStorage.getItem(key))||{}}catch(e){return {}}})()
+const save = ()=>{try{localStorage.setItem(key,JSON.stringify(results))}catch(e){}}
+const dlg = document.getElementById("dlg"), paint = document.getElementById("paint")
+let cleanup = null
+
+function parts(){
+  const out = JSON.parse(JSON.stringify(report.parts))
+  report.checks.forEach(c=>{
+    const r = results[c.id], p = out[c.part]
+    if(!r||!p) return
+    p.state = r.ok?"healthy":"weak"
+    p.brief = r.note
+    if(c.fact) p.facts = p.facts.map(([t,v])=>t===c.fact?[t,r.note]:[t,v])
+  })
+  return out
+}
+
+function draw(){
+  const P = parts(), all = Object.entries(P)
+  const count = s=>all.filter(([,p])=>p.state===s).length
+  const focus = P[report.focus]
+  const gradeClass = report.score>=80?"g-good":report.score>=50?"":"g-poor"
+  const statusText = p=>`<span class="status ${p.state}">${states[p.state]}</span>`
+  const ticks = Array.from({length:100},(_,i)=>`<path class="${i<report.score?"on":""}" d="M180 8v${i%5===0?32:24}" transform="rotate(${(i-49.5)*2.52} 180 180)" stroke-width="3.65"/>`).join("")
+  const brand = `<svg viewBox="0 0 34 28" width="34" height="28" aria-hidden="true">${[9,16,24,16,10,17].map((h,i)=>`<path d="M${3+i*5.4} ${(28-h)/2}v${h}" stroke="currentColor" stroke-width="3.2"/>`).join("")}</svg>`
+  const specs = p=>`<dl class="${p.facts.length<3?"one":""}">${p.facts.map(([t,v])=>`<div><dt>${esc(t)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`
+  const checkRow = c=>{
+    const r = results[c.id]
+    return `<button data-check="${c.id}" class="${r?(r.ok?"pass":"fail"):""}">${icon(c.id,25)}<span>${esc(c.name)}<small>${esc(r?r.note:"Not tested yet")}</small></span>${icon("arrow",18)}</button>`
+  }
+  const scoring = report.scoring&&report.scoring.length?`<section class="block" id="score"><h2>How the score is worked out</h2>
+    <p>Every laptop starts at 100. Points come off for wear, age and anything that limits it.</p>
+    <div class="sum"><div><span>Starting score</span><span>100</span></div>
+    ${report.scoring.map(([t,n])=>`<div><span>${esc(t)}</span><span>${n>0?"+":"−"}${Math.abs(n)}</span></div>`).join("")}
+    <div class="total"><span>Overall health</span><span>${report.score} out of 100 · ${esc(report.grade)}</span></div></div></section>`:""
+  document.getElementById("top").innerHTML = `<header><div class="wrap"><b>${brand}Laptop health report</b>
+<nav><a href="#overview">Overview</a><a href="#history">Device history</a><a href="#tests">Manual checks</a></nav>
+<span>${esc(report.date)}</span><button id="print">${icon("print",17)}Print report</button></div></header>
+<main class="wrap" id="overview"><aside>
+<h1>${esc(report.model)}</h1><p>${[report.size,report.type&&"Type "+report.type,report.serial&&"Serial "+report.serial].filter(Boolean).map(esc).join(" &nbsp;·&nbsp; ")}</p>
+<div class="dial ${gradeClass}"><svg viewBox="0 0 360 294" aria-hidden="true">${ticks}</svg>
+<div class="grade"><span>Overall health</span><strong>${report.score}</strong><span>out of 100</span><b>${esc(report.grade)}</b></div></div>
+<div class="summary${focus&&report.age!=null?"":" one"}">${report.age!=null?`<div><span>Estimated age</span><strong>${report.age} <em>${report.age===1?"year":"years"}</em></strong><small>${esc(report.madeLabel)}</small></div>`:""}
+${focus?`<a href="#${report.focus}" class="${focus.state}"><span>${esc(focus.name)}${focus.unit==="capacity left"?" health":""}</span><strong>${esc(focus.value)}</strong><small>${states[focus.state]} ${esc(focus.name.toLowerCase())} ${icon("arrow",16)}</small></a>`:""}</div>
+</aside>
+<div class="results">
+<section class="overview"><div class="title"><h2>Part status</h2><div class="counts">${["healthy","ageing","weak"].map(s=>`<span class="${s}">${count(s)} ${s}</span>`).join("")}</div></div>
+${all.map(([id,p])=>`<a class="row ${p.state}" href="#${id}">${icon(id)}<b>${esc(p.name)}</b><span class="brief">${esc(p.brief)}</span>${statusText(p)}${icon("next",16)}</a>`).join("")}</section>
+${all.map(([id,p])=>`<article id="${id}" class="${p.state}">
+<div class="title"><h2>${icon(id,27)}${esc(p.name)}</h2>${statusText(p)}</div>
+<h3>${esc(p.headline)}</h3>${p.note?`<p>${esc(p.note)}</p>`:""}
+${p.bar!=null?`<div class="power"><div style="width:${Math.round(p.bar*100)}%"></div></div>`:""}${specs(p)}</article>`).join("")}
+<section class="block" id="history"><h2>Device history</h2><ol>${report.history.map(([w,t,d])=>`<li><time>${esc(w)}</time><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join("")}</ol></section>
+<section class="block" id="tests"><h2>Manual checks</h2><p>Four things only you can check. Each takes under a minute.</p><div class="checklist">${report.checks.map(checkRow).join("")}</div></section>
+${scoring}
+<footer><span>${esc(report.model)} &nbsp; / &nbsp; ${esc(report.date)}</span><a href="#top">Back to top ${icon("up",16)}</a></footer>
+</div></main>`
+  document.getElementById("print").onclick = ()=>window.print()
+  document.querySelectorAll("[data-check]").forEach(b=>b.onclick = ()=>TESTS[b.dataset.check]())
+}
+
+function show(html){ dlg.innerHTML = html; if(!dlg.open) dlg.showModal() }
+function hide(){ if(cleanup){cleanup();cleanup=null} if(dlg.open) dlg.close() }
+function done(id,ok,note){ results[id] = {ok,note}; save(); hide(); draw() }
+dlg.addEventListener("cancel",()=>{ if(cleanup){cleanup();cleanup=null} })
+dlg.addEventListener("click",e=>{ if(e.target===dlg) hide() })
+
+const ROWS = [
+  [["Escape","Esc"],["F1"],["F2"],["F3"],["F4"],["F5"],["F6"],["F7"],["F8"],["F9"],["F10"],["F11"],["F12"],["Home"],["End"],["Insert","Ins"],["Delete","Del"]],
+  [["Backquote","`"],["Digit1","1"],["Digit2","2"],["Digit3","3"],["Digit4","4"],["Digit5","5"],["Digit6","6"],["Digit7","7"],["Digit8","8"],["Digit9","9"],["Digit0","0"],["Minus","-"],["Equal","="],["Backspace","Back",2]],
+  [["Tab","Tab",1.5],["KeyQ","Q"],["KeyW","W"],["KeyE","E"],["KeyR","R"],["KeyT","T"],["KeyY","Y"],["KeyU","U"],["KeyI","I"],["KeyO","O"],["KeyP","P"],["BracketLeft","["],["BracketRight","]"],["Backslash","\\",1.5]],
+  [["CapsLock","Caps",1.8],["KeyA","A"],["KeyS","S"],["KeyD","D"],["KeyF","F"],["KeyG","G"],["KeyH","H"],["KeyJ","J"],["KeyK","K"],["KeyL","L"],["Semicolon",";"],["Quote","'"],["Enter","Enter",2.2]],
+  [["ShiftLeft","Shift",2.3],["KeyZ","Z"],["KeyX","X"],["KeyC","C"],["KeyV","V"],["KeyB","B"],["KeyN","N"],["KeyM","M"],["Comma",","],["Period","."],["Slash","/"],["ShiftRight","Shift",2.7]],
+  [["ControlLeft","Ctrl",1.3],["MetaLeft","Win",1.3],["AltLeft","Alt",1.3],["Space","Space",5.4],["AltRight","Alt"],["ControlRight","Ctrl"],["PageUp","PgUp"],["ArrowUp","↑"],["PageDown","PgDn"],["ArrowLeft","←"],["ArrowDown","↓"],["ArrowRight","→"]]
+]
+const TESTS = {
+  keyboard(){
+    const total = ROWS.flat().length, hit = new Set()
+    show(`<h2>Keyboard check</h2><p>Press every key once. A key that works turns green. The Fn key cannot be seen by a web page.</p>
+      <div class="kb">${ROWS.map(r=>`<div>${r.map(([c,l,w])=>`<kbd data-c="${c}" style="--w:${w||1}">${esc(l||c)}</kbd>`).join("")}</div>`).join("")}</div>
+      <div class="act"><button class="yes" id="t-ok">All keys work</button><button class="no" id="t-no">Some keys are dead</button><output id="t-n">0 of ${total} keys</output></div>`)
+    const down = e=>{
+      e.preventDefault()
+      const k = dlg.querySelector(`kbd[data-c="${e.code}"]`)
+      if(!k) return
+      k.classList.add("hit"); hit.add(e.code)
+      dlg.querySelector("#t-n").textContent = `${hit.size} of ${total} keys`
+    }
+    addEventListener("keydown",down,true)
+    cleanup = ()=>removeEventListener("keydown",down,true)
+    dlg.querySelector("#t-ok").onclick = ()=>done("keyboard",true,`Passed · ${hit.size} of ${total} keys pressed`)
+    dlg.querySelector("#t-no").onclick = ()=>done("keyboard",false,"Some keys do not work")
+  },
+  screen(){
+    const cols = ["#ffffff","#ff0000","#00ff00","#0000ff","#000000"]
+    let i = 0
+    paint.style.background = cols[0]
+    paint.classList.add("open")
+    if(paint.requestFullscreen) paint.requestFullscreen().catch(()=>{})
+    paint.onclick = ()=>{
+      i++
+      if(i<cols.length){ paint.style.background = cols[i]; return }
+      paint.classList.remove("open")
+      if(document.fullscreenElement) document.exitFullscreen()
+      show(`<h2>Screen check</h2><p>Did you see any dot, line or patch that stayed the wrong colour?</p>
+        <div class="act"><button class="yes" id="t-ok">No, it was clean</button><button class="no" id="t-no">Yes, I saw a mark</button></div>`)
+      dlg.querySelector("#t-ok").onclick = ()=>done("screen",true,"No dead dots seen")
+      dlg.querySelector("#t-no").onclick = ()=>done("screen",false,"Marks seen on the screen")
+    }
+  },
+  camera(){
+    show(`<h2>Camera check</h2><p>Allow the camera when the browser asks. You should see yourself clearly.</p><video autoplay muted playsinline></video>
+      <div class="act"><button class="yes" id="t-ok">I can see myself</button><button class="no" id="t-no">No picture</button><output id="t-n"></output></div>`)
+    let stream = null
+    const md = navigator.mediaDevices
+    if(md&&md.getUserMedia) md.getUserMedia({video:true}).then(s=>{ stream = s; const v = dlg.querySelector("video"); if(v) v.srcObject = s; else s.getTracks().forEach(t=>t.stop()) }).catch(e=>{ const o = dlg.querySelector("#t-n"); if(o) o.textContent = "The camera did not open ("+e.name+")" })
+    else dlg.querySelector("#t-n").textContent = "This browser cannot open the camera here"
+    cleanup = ()=>{ if(stream) stream.getTracks().forEach(t=>t.stop()) }
+    dlg.querySelector("#t-ok").onclick = ()=>done("camera",true,"Passed · picture is clear")
+    dlg.querySelector("#t-no").onclick = ()=>done("camera",false,"Camera gave no picture")
+  },
+  speakers(){
+    show(`<h2>Speaker check</h2><p>Play each side. You should hear a clear tone from that side only.</p>
+      <div class="act"><button id="t-l">Play left</button><button id="t-r">Play right</button></div>
+      <div class="act"><button class="yes" id="t-ok">Both sides are clear</button><button class="no" id="t-no">One side is silent or crackles</button></div>`)
+    const ac = new (window.AudioContext||window.webkitAudioContext)()
+    const beep = pan=>{
+      const o = ac.createOscillator(), g = ac.createGain(), p = ac.createStereoPanner()
+      o.frequency.value = 440; p.pan.value = pan
+      g.gain.setValueAtTime(0,ac.currentTime)
+      g.gain.linearRampToValueAtTime(.3,ac.currentTime+.05)
+      g.gain.linearRampToValueAtTime(0,ac.currentTime+1.2)
+      o.connect(g).connect(p).connect(ac.destination)
+      o.start(); o.stop(ac.currentTime+1.25)
+    }
+    dlg.querySelector("#t-l").onclick = ()=>beep(-1)
+    dlg.querySelector("#t-r").onclick = ()=>beep(1)
+    cleanup = ()=>ac.close()
+    dlg.querySelector("#t-ok").onclick = ()=>done("speakers",true,"Passed · both sides clear")
+    dlg.querySelector("#t-no").onclick = ()=>done("speakers",false,"A speaker has a problem")
+  }
+}
+draw()
+{
+  const P = parts(), el = document.createElement("script")
+  el.type = "application/json"; el.id = "lh-summary"
+  el.textContent = JSON.stringify({model:report.model,score:report.score,grade:report.grade,age:report.age,made:report.madeLabel,scoring:report.scoring,
+    parts:Object.entries(P).map(([id,p])=>({id,name:p.name,state:p.state,brief:p.brief,headline:p.headline}))}).replace(/</g,"\\u003c")
+  document.body.appendChild(el)
+}
+</script>
+</body></html>
