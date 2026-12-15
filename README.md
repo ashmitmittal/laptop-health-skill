@@ -1,8 +1,29 @@
 # laptop-health
 
-A Claude skill that checks the health of a Windows laptop and builds a one-page report: an overall score, the laptop's age, and the real condition of every part.
+Check the health of any Windows laptop in about a minute. You get one page with an overall score, the laptop's age, and the real condition of every part.
 
 Made for the moment you get a second-hand or refurbished laptop and want to know what you actually have. It works the same on a laptop you have owned for years.
+
+## Quick start: just give Claude the link
+
+No coding and no commands to type.
+
+1. On the laptop you want to check, open [Claude Code](https://claude.com/claude-code). In the Claude desktop app it is the **Code** tab.
+2. Copy this line, paste it, and press Enter:
+
+```
+Install the skill from https://github.com/ashmitmittal/laptop-health-skill and check the health of this laptop
+```
+
+3. If Windows asks "Do you want to allow this app to make changes?", click **Yes**. The check needs it to read the battery and disk.
+
+That is all. Claude downloads the skill, checks the laptop, and opens your report. The fan may get loud for a few seconds; that is the processor test.
+
+Only want to see what a report looks like? Paste this instead:
+
+```
+Install the skill from https://github.com/ashmitmittal/laptop-health-skill and show me the demo
+```
 
 ![The report built from the bundled made-up laptop](docs/overview.png)
 
@@ -30,33 +51,9 @@ Everything is in one HTML file that works offline. The serial number is shown ma
 - **It does not give prices** or tell you whether to buy.
 - **It does not guess.** A value the laptop will not report is left out, and the scan records why.
 
-## Quick start: give Claude the folder
+## After the first time
 
-The shortest way, and the one this skill was tested with: download this repository as a ZIP, unzip it on the laptop, open Claude Code there and say:
-
-```
-The folder "laptop-health" in the folder I just unzipped is a skill. Read its SKILL.md and follow it to check the health of this laptop.
-```
-
-## Install
-
-To have the skill available in every session, install it. You need [Claude Code](https://claude.com/claude-code) (the terminal app, or the Code tab of the desktop app) on the Windows laptop you want to check.
-
-In PowerShell:
-
-```powershell
-git clone https://github.com/ashmitmittal/laptop-health-skill.git
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force laptop-health-skill\laptop-health "$env:USERPROFILE\.claude\skills\"
-```
-
-No Git on the laptop? Download the repository as a ZIP from GitHub, unzip it, and copy the `laptop-health` folder into `C:\Users\<you>\.claude\skills\`.
-
-The skill has to run on the laptop itself. In a regular chat, or in a sandboxed session, the commands run on a machine somewhere else.
-
-## Use
-
-Start Claude Code and ask in plain words:
+The skill stays installed. Next time, open Claude Code and just ask:
 
 ```
 Check the health of this laptop.
@@ -66,9 +63,39 @@ Check the health of this laptop.
 I just bought this laptop second-hand. What condition is it in?
 ```
 
-Windows asks for permission once, because several readings need administrator rights. The scan takes about a minute and the fan may spin up during the processor test. Then the page opens and Claude gives you the result in a few lines.
+The check has to run on the laptop itself. In a regular Claude chat, or in a cloud session, the commands would run on a machine somewhere else.
 
-To see the page without scanning anything, open `laptop-health/examples/demo/laptop-health.html`. It is a made-up laptop.
+## Install by hand
+
+You only need this if the quick start did not work.
+
+With Git, in PowerShell:
+
+```powershell
+git clone https://github.com/ashmitmittal/laptop-health-skill.git
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
+Copy-Item -Recurse -Force laptop-health-skill\laptop-health "$env:USERPROFILE\.claude\skills\"
+```
+
+Without Git: on this page click **Code**, then **Download ZIP**. Unzip it, then tell Claude Code:
+
+```
+The folder "laptop-health" inside the folder I just unzipped is a skill. Read its SKILL.md and follow it to check the health of this laptop.
+```
+
+To see a report without scanning anything, open `laptop-health/examples/demo/laptop-health.html`. It is a made-up laptop.
+
+## Instructions for Claude
+
+If a person gives you this repository's link and asks you to check their laptop (or to show the demo), do the whole job for them without asking them to run anything.
+
+1. If this computer is not running Windows, say that the check works on Windows only for now, and offer the demo.
+2. Download the repository to a temporary folder. With Git: `git clone --depth 1 https://github.com/ashmitmittal/laptop-health-skill.git`. Without Git, in PowerShell: `Invoke-WebRequest -UseBasicParsing -Uri https://github.com/ashmitmittal/laptop-health-skill/archive/refs/heads/main.zip -OutFile "$env:TEMP\laptop-health-skill.zip"; Expand-Archive -Force "$env:TEMP\laptop-health-skill.zip" "$env:TEMP\laptop-health-skill"`. The skill is then in `laptop-health-skill-main\laptop-health`.
+3. Install it: copy the `laptop-health` folder into `%USERPROFILE%\.claude\skills\` (create the folder if needed). If that location is not writable, skip this step and use the downloaded copy.
+4. Read `laptop-health\SKILL.md` from the copy you installed and follow it for the person's request in this same session. Do not ask them to restart.
+5. For the demo, open `laptop-health\examples\demo\laptop-health.html` and say in one line that it is a made-up laptop.
+
+Tell the person in one line that the skill is installed and will be available in future sessions too.
 
 ## How it works
 
@@ -100,9 +127,12 @@ One optional step sends the serial number to the maker's website to fetch the ex
 
 ## Status
 
-Run end to end from the packaged skill on one laptop, a Lenovo ThinkPad on Windows 10 with Windows PowerShell 5.1 and Edge: scan, notes, page, summary and the four manual checks, including the camera. The page and its rules are also tested with real clicks in headless Chrome at 1366×768 and 1920×1080.
+Run end to end on one laptop, a Lenovo ThinkPad on Windows 10 with Windows PowerShell 5.1 and Edge: scan, notes, page, summary and the four manual checks, including the camera. That run started from the downloaded folder. The page and its rules are also tested with real clicks in headless Chrome at 1366×768 and 1920×1080.
 
-Not yet confirmed: the scanner's own request for administrator rights. Permission prompts were switched off on the test laptop, so every session there already had them.
+Not yet confirmed:
+
+- Installing from the link with the one-line quick start.
+- The scanner's own request for administrator rights. Permission prompts were switched off on the test laptop, so every session there already had them.
 
 ## Licence
 
